@@ -1,1 +1,5 @@
 
+parameters.m存储参数
+function_4.m是模型
+inversed_heading_representation.m是模拟的入口，运行这个代码
+Figure_type_2.m是数据处理和作图
