@@ -1,1 +1,4 @@
-
+parameters.m存储参数
+function_1.m是模型
+heading_representation.m是模拟的入口，运行这个代码
+Figure.m是数据处理和作图
